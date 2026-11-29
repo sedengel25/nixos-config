@@ -11,6 +11,7 @@
     ../../modules/audio.nix
     ../../modules/bluetooth.nix
     ../../modules/eduvpn.nix
+    ../../modules/ausweisapp.nix
     ../../modules/tailscale.nix
     ../../modules/syncthing.nix
     ../../modules/monitoring.nix
