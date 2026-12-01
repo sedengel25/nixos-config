@@ -44,6 +44,7 @@ let
     duckdb
     httr2
     igraph
+    ggcorrplot
     # DA-UL
     ggdendro
     palmerpenguins
