@@ -65,6 +65,9 @@ in
   #  - provides the backend that tools like dconf-editor or gsettings use
   programs.dconf.enable = true;
 
+  
+  # Lets perf use the CPU's hardware counters without root
+  boot.kernel.sysctl."kernel.perf_event_paranoid" = 1;
   # --- CLI tools ---
   environment.systemPackages = with pkgs; [
     # Nix
@@ -111,6 +114,9 @@ in
 
     # Compile
     gnumake
+
+    # Profiling
+    perf
 
     # Presentations
     quarto-pinned
