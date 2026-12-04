@@ -117,6 +117,7 @@ in
 
     # Profiling
     perf
+    hotspot
 
     # Presentations
     quarto-pinned
