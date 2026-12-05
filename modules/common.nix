@@ -92,6 +92,7 @@ in
     # (not `fdfind` as on Debian/Ubuntu); ripgrep provides `rg`.
     fd        # fast find replacement
     ripgrep   # fast grep replacement (rg)
+    rename
 
     # Archives: pack/unpack
     zip
