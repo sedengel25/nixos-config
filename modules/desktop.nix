@@ -39,6 +39,9 @@
   services.udisks2.enable = true;
   services.gvfs.enable = true;
 
+  
+  services.autorandr.enable = true;
+
   # --- Packages needed by i3 ---
   environment.systemPackages = with pkgs; [
     dex                   # runs XDG .desktop autostart entries on login
@@ -49,6 +52,7 @@
     psmisc                # process utilities, provides `killall`, `fuser`, `pstree`
     feh                   # lightweight image viewer, used here to set the wallpaper
     brightnessctl         # CLI to control screen brightness
+    arandr                # GUI for xrandr: drag monitors into place, save as script
   ];
 
   # udev rule: lets "video" group write brightness without root
