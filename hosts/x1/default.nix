@@ -26,6 +26,7 @@
   # --- Bootloader (Dual-Boot mit Windows) ---
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.systemd-boot.configurationLimit = 3;
 
   # --- WICHTIG: pro Host, nicht ändern nach Erstinstallation ---
   system.stateVersion = "26.05";
